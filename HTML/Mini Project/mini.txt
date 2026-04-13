@@ -1,0 +1,38 @@
+#include <stdio.h>
+int main(){
+    int choice;
+    float balance =0,amount;
+    
+    printf("===simple bank system===\n");
+    
+    while(1){
+        printf("\n menu:\n");
+        printf("1. deposit\n");
+        printf("2. withdrawn\n");
+        printf("3. check balance\n");
+        printf("4. exit\n");
+        
+        printf("enter your choice: ");
+        scanf("%d", &choice);
+        
+        switch (choice){
+            
+            case 1:
+                printf("enter amount to deposite: ");
+                scanf("%f",&amount);
+                
+                if (amount > 0){
+                    balance += amount;//operator
+                    printf("amount deposited successfully\n");
+                }else{
+                    printf("invalid amount\n");
+                }
+                break;
+                
+            case 2:
+                printf("enter amount to withdraw: ");
+        }
+        
+        
+    }
+}

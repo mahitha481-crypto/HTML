@@ -1,0 +1,108 @@
+1)
+
+#include <stdio.h>                                          
+int main() 
+{
+    printf("Hello Students");
+    return 0;
+}
+
+
+
+2) 
+
+#include <stdio.h>
+int main() {
+    int age;
+    double salary;
+    char grade;
+    char name[50];
+    
+    printf("enter your name: ");
+    scanf("%s", &name);
+    
+    printf("enter your age: ");
+    scanf("%d", &age);
+    
+    printf("enter your salary: ");
+    scanf("%lf", &salary);
+    
+    printf("enter your grade: ");
+    scanf(" %c", &grade);
+    
+    
+    printf("\n--- yout details---\n");
+    printf("name :%s\n", name);
+    printf("age :%d\n", age);
+    printf("salary :%lf\n", salary);
+    printf("grade :%c\n", grade);
+    
+    return 0;
+}
+
+3)To find
+
+#include <stdio.h>
+int main() {
+int a,b;
+printf("enter two numbers: ");
+scanf("%d %d", &a, &b);
+printf("addition = %d\n", a + b);
+printf("subtraction = %d\n", a- b);
+printf("multiplication = %d\n", a * b);
+printf("division = %d\n", a / b);
+return 0;
+}
+
+4)To find odd ,even num:
+
+#include <stdio.h>
+
+int main() {
+    int num;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    if (num % 2 == 0) {
+        printf("The number is Even");
+    }
+    else {
+        printf("The number is Odd");
+    }
+
+    return 0;
+}
+
+5)To find largest num:
+
+#include <stdio.h>
+
+int main() {
+int a, b;
+printf("Enter two number: ");
+scanf("%d %d", &a, &b);
+if (a > b)
+printf("%d is largest", a);
+else 
+printf("%d is largest", b);
+return 0;
+}
+
+6)To find Factorial:
+
+#include <stdio.h>
+int main(){
+    int n, fact=1;
+    printf("enter number: ");
+    scanf("%d", &n);
+    for(int i=1; i<=n; i++) {
+        fact *=i;
+}
+        printf("factorial = %d", fact);
+        return 0;
+}
+
+7)
+
+
